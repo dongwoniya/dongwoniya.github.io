@@ -11,14 +11,14 @@ header,footer{display:flex;align-items:center;justify-content:space-between;padd
 strong{letter-spacing:-.05em;font-size:1.35rem}
 button{border:1px solid currentColor;border-radius:30px;padding:10px 17px;font:inherit;font-size:.93rem;font-weight:600;background:transparent;color:inherit;cursor:pointer}button:hover{background:#ffffff30}
 section{text-align:center;padding:6vh 4vw 52vh}h1{font-size:clamp(2.65rem,8vw,7.8rem);letter-spacing:-.075em;margin:0 0 15px;line-height:1.14}p{font-size:clamp(1rem,1.7vw,1.4rem);letter-spacing:-.04em;margin:0;line-height:1.7}
-svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,850px);height:50vh;z-index:-1}footer{position:absolute;bottom:0;color:white;width:100%;font-size:.875rem}#stars,.night #birds{opacity:0}.night #stars{opacity:1}svg *{transition:fill .5s,opacity .5s}
-</style>
+main>svg{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,850px);height:50vh;z-index:-1}footer{position:absolute;bottom:0;color:white;width:100%;font-size:.875rem}#stars,.night #birds{opacity:0}.night #stars{opacity:1}svg *{transition:fill .5s,opacity .5s}
+main>svg>circle{transform-origin:700px 148px;transform:scaleX(calc(1400 / 500 * 50vh / max(100vw,850px)))}</style>
 <main>
 <header><strong>dongwoniya.</strong><button type="button">☾　밤으로 보기</button></header>
 <section><h1>안녕하세요!</h1><p>제 첫 홈페이지에 오신 걸 환영합니다.</p></section>
 <svg viewBox="0 0 1400 500" preserveAspectRatio="none" aria-hidden="true">
 <g id="stars" fill="white"><circle cx="0" cy="0" r="1"/><circle cx="397" cy="71" r="2"/><circle cx="794" cy="142" r="3"/><circle cx="1191" cy="40" r="1"/><circle cx="188" cy="111" r="2"/><circle cx="585" cy="9" r="3"/><circle cx="982" cy="80" r="1"/><circle cx="1379" cy="151" r="2"/><circle cx="376" cy="49" r="3"/><circle cx="773" cy="120" r="1"/><circle cx="1170" cy="18" r="2"/><circle cx="167" cy="89" r="3"/><circle cx="564" cy="160" r="1"/><circle cx="961" cy="58" r="2"/><circle cx="1358" cy="129" r="3"/><circle cx="355" cy="27" r="1"/><circle cx="752" cy="98" r="2"/><circle cx="1149" cy="169" r="3"/><circle cx="146" cy="67" r="1"/><circle cx="543" cy="138" r="2"/><circle cx="940" cy="36" r="3"/><circle cx="1337" cy="107" r="1"/><circle cx="334" cy="5" r="2"/><circle cx="731" cy="76" r="3"/><circle cx="1128" cy="147" r="1"/><circle cx="125" cy="45" r="2"/><circle cx="522" cy="116" r="3"/><circle cx="919" cy="14" r="1"/><circle cx="1316" cy="85" r="2"/><circle cx="313" cy="156" r="3"/><circle cx="710" cy="54" r="1"/><circle cx="1107" cy="125" r="2"/><circle cx="104" cy="23" r="3"/><circle cx="501" cy="94" r="1"/><circle cx="898" cy="165" r="2"/><circle cx="1295" cy="63" r="3"/><circle cx="292" cy="134" r="1"/><circle cx="689" cy="32" r="2"/><circle cx="1086" cy="103" r="3"/><circle cx="83" cy="1" r="1"/><circle cx="480" cy="72" r="2"/><circle cx="877" cy="143" r="3"/></g>
-<svg x="550" width="300" height="290" viewBox="0 0 300 290" preserveAspectRatio="xMidYMax meet"><circle cx="150" cy="160" r="110" fill="var(--sun)"/></svg>
+<circle cx="700" cy="148" r="108" fill="var(--sun)"/>
 <path id="birds" d="M430 85q15 -3 25 10q6 -15 22 -19M485 51q11 -3 18 7q8 -12 17 -13M905 110q16 -2 24 8q7 -14 21 -14" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
 <path fill="var(--far)" d="M0 115Q150 45 345 164T780 212Q900 217 1100 126T1400 100V500H0Z"/>
 <path fill="var(--sea)" d="M0 198Q300 180 700 198T1400 192V500H0Z"/>
